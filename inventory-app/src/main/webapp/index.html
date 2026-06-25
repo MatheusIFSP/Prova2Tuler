@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Inventory System</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI',sans-serif; background:#f0f2f5; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; }
+  h1 { font-size:1.8rem; color:#1a1a2e; margin-bottom:.25rem; }
+  p  { color:#666; font-size:.9rem; margin-bottom:2rem; }
+  .cards { display:flex; gap:1.2rem; flex-wrap:wrap; justify-content:center; }
+  .card  { background:#fff; border-radius:10px; padding:1.75rem 2rem; text-align:center; text-decoration:none; color:#1a1a2e; box-shadow:0 2px 10px rgba(0,0,0,.08); transition:transform .2s,box-shadow .2s; min-width:160px; }
+  .card:hover { transform:translateY(-4px); box-shadow:0 8px 24px rgba(0,0,0,.14); }
+  .card .icon  { font-size:2rem; margin-bottom:.6rem; }
+  .card .label { font-weight:600; }
+</style>
+</head>
+<body>
+  <h1>Inventory System</h1>
+  <p>CBTSWE1 – ADS 571 &middot; Prof. Wellington Tuler Moraes</p>
+  <div class="cards">
+    <a class="card" href="listaSalesman">
+      <div class="icon">&#128100;</div>
+      <div class="label">Vendedores</div>
+    </a>
+    <a class="card" href="listaCustomer">
+      <div class="icon">&#128101;</div>
+      <div class="label">Clientes</div>
+    </a>
+    <a class="card" href="listaOrder">
+      <div class="icon">&#128203;</div>
+      <div class="label">Ordens de Venda</div>
+    </a>
+  </div>
+</body>
+</html>
